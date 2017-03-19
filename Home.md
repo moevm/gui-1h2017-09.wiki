@@ -37,7 +37,7 @@
 Интерфейс пользователя <br>
 
 
-![v1](https://pp.userapi.com/c637227/v637227029/359c1/mFboU9bph_Y.jpg)
+![v1](https://pp.userapi.com/c636727/v636727415/46f13/S8rFpuyt6-Q.jpg)
 
 
 
