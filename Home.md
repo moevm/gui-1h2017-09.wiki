@@ -41,7 +41,7 @@
 
 Архитектура БД
 
-![v1](https://pp.userapi.com/c637317/v637317415/3c89c/edPfqnrwG7c.jpg)
+![v1](https://pp.userapi.com/c637317/v637317415/3c8f2/tIPNDhXYem8.jpg)
 
 
 
