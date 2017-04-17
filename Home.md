@@ -39,5 +39,9 @@
 
 ![v1](https://pp.userapi.com/c636727/v636727415/46f13/S8rFpuyt6-Q.jpg)
 
+Архитектура БД
+
+![v1](https://pp.userapi.com/c637317/v637317415/3c89c/edPfqnrwG7c.jpg)
+
 
 
